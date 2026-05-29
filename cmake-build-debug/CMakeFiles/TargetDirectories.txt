@@ -1,0 +1,3 @@
+C:/Users/issae/Downloads/projet_geometrie-20260104T142623Z-1-001/projet_geometrie/cmake-build-debug/CMakeFiles/projet_geometrie.dir
+C:/Users/issae/Downloads/projet_geometrie-20260104T142623Z-1-001/projet_geometrie/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/issae/Downloads/projet_geometrie-20260104T142623Z-1-001/projet_geometrie/cmake-build-debug/CMakeFiles/rebuild_cache.dir
